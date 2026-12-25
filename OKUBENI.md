@@ -1,6 +1,6 @@
-# Tilkinin Kirası
+# Tilki Gelmeden
 
-Yumurtayı ısıt, çatlamadan sat, kirayı tilkiye yetiştir.
+Yumurtayı ısıt, çatlamadan sat, tilki gelmeden çiti sağlamlaştır.
 
 Oyna: https://tunagokkaya-max.github.io/tilkinin-kirasi-oyun/
 

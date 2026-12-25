@@ -48,7 +48,7 @@ const CHARMS = {
   ari:    {r: 1, n: ['Kovan', 'Beehive'], d: ['Sattığın yumurta kalıcı +3 değer kazanır.', 'Each egg you sell gains +3 value for good.']},
   kedi:   {r: 2, n: ['Kara kedi', 'Black cat'], d: ['Tüm satışlar x2, risk 1,4 kat.', 'All sales x2, risk is 1.4x.']},
   nazar:  {r: 2, n: ['Nazar boncuğu', 'Evil eye bead'], d: ['Her günün ilk çatlağını önler.', 'Prevents the first crack of each day.']},
-  sigorta:{r: 2, n: ['Sigorta kağıdı', 'Insurance slip'], d: ['Kiranın en az yarısı varsa seni bir kez kurtarır, sonra yok olur.', 'Saves you once if you have at least half the rent, then it is gone.']}
+  sigorta:{r: 2, n: ['Yedek kilit', 'Spare lock'], d: ['Hedefin en az yarısı varsa seni bir kez kurtarır, sonra yok olur.', 'Saves you once if you have at least half the goal, then it is gone.']}
 };
 const BOSSES = {
   don:     {n: ['Ayaz', 'Frost'], d: ['Her ısıtma 0,2 daha az ısı verir.', 'Each warm gives 0.2 less heat.']},
@@ -66,10 +66,10 @@ const DECKS = {
 };
 const DIFF = [
   ['Normal', 'Normal'],
-  ['Kira %20 yüksek', 'Rent is 20% higher'],
+  ['Hedef %20 yüksek', 'Goal is 20% higher'],
   ['Ayrıca günlük fener 1', 'Also only 1 lantern a day'],
   ['Ayrıca pazar 1 yem pahalı', 'Also the market costs 1 more feed'],
-  ['Ayrıca kira %45 yüksek', 'Also rent is 45% higher']
+  ['Ayrıca hedef %45 yüksek', 'Also the goal is 45% higher']
 ];
 
 const rnd = S => { let t = S.rng = (S.rng + 0x6D2B79F5) | 0; t = Math.imul(t ^ t >>> 15, 1 | t); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
